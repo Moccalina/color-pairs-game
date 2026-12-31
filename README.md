@@ -31,6 +31,6 @@
 
 ## 🔗 Weiterführende Links
 
-* 🧪 **Automatisierte Playwright-Testsuite:** [Moccalina/qa-ui-automation-lab](https://moccalina.github.io/color-pairs-game/)
+* 🧪 **Automatisierte Playwright-Testsuite:** [Moccalina/qa-ui-automation-lab](https://github.com/Moccalina/qa-ui-automation-lab)
 * ♿ **Accessibility Audit & Test-Dokumentation (WCAG 2.2):** [QA UI Automation – Accessibility Audit](https://qa-ui-automation.blogspot.com/p/accessibility-audit.html)
 * 📝 **QA-Case-Study & Hintergrundartikel:** [QA UI Automation Blog](https://qa-ui-automation.blogspot.com/)
