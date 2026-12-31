@@ -2,7 +2,8 @@
 
 **Color Pairs** ist ein modernes, barrierefreies Farb-Memory-Spiel (*by moccagames*) mit fünf ansteigenden Schwierigkeitsgraden und acht wählbaren Farbpaletten-Modi – entwickelt als schlanke Single-Page-Webanwendung ohne externe Frameworks.
 
-👉 **[Jetzt direkt im Browser spielen (GitHub Pages)]([https://github.io](https://moccalina.github.io/color-pairs-game/))**
+👉 **[Jetzt direkt im Browser spielen (GitHub Pages)](https://moccalina.github.io/color-pairs-game/)**
+
 
 
 ---
@@ -30,6 +31,6 @@
 
 ## 🔗 Weiterführende Links
 
-* 🧪 **Automatisierte Playwright-Testsuite:** [Moccalina/qa-ui-automation-lab]([https://github.com](https://moccalina.github.io/color-pairs-game/))
-* ♿ **Accessibility Audit & Test-Dokumentation (WCAG 2.2):** [QA UI Automation – Accessibility Audit]([https://blogspot.com](https://qa-ui-automation.blogspot.com/p/accessibility-audit.html))
-* 📝 **QA-Case-Study & Hintergrundartikel:** [QA UI Automation Blog]([https://blogspot.com](https://qa-ui-automation.blogspot.com/))
+* 🧪 **Automatisierte Playwright-Testsuite:** [Moccalina/qa-ui-automation-lab](https://moccalina.github.io/color-pairs-game/)
+* ♿ **Accessibility Audit & Test-Dokumentation (WCAG 2.2):** [QA UI Automation – Accessibility Audit](https://qa-ui-automation.blogspot.com/p/accessibility-audit.html)
+* 📝 **QA-Case-Study & Hintergrundartikel:** [QA UI Automation Blog](https://qa-ui-automation.blogspot.com/)
